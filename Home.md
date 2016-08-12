@@ -20,7 +20,7 @@
 
 Aquí entramos a  URL de UBIDOTS y nos muestra esta pantalla para registrarnos:
 
-![Captura](Captura)
+![](Captura)
  Después se entra al botón sign up para poder registrarnos y luego el botón SIGN UP:
  
 De ahí se entra en login para poder ingresar el nombre del usuario y la contraseña y luego se pone SIGN UP:
