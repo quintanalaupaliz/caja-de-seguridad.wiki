@@ -20,11 +20,12 @@
 
    ![](http://fotos.subefotos.com/432f00594cb953d9740b331f44cf1001o.jpg)
 
-una vez instalado podemos programar en el arduino según lo que necesitamos obtener en nuestro caso haremos un proyecto de caja fuerte que sirve para prevenir robos.
+una vez instalado podemos programar en el arduino según lo que necesitamos obtener nuestra necesidad en nuestro caso haremos un proyecto de caja fuerte que sirve para prevenir robos.
 
 ![](http://fotos.subefotos.com/48908406e97fcae921c8083a314b02ceo.jpg)
 
 
+   UBIDOTS es una nube donde que podemos administrar desde ella nuestro proyecto que esta programado en arduino uno
    Aquí entramos a  URL de UBIDOTS y nos muestra esta pantalla para registrarnos:
 
    ![](http://fotos.subefotos.com/84e4d73c3137909f4efc57ee0637ec8co.png)
@@ -37,7 +38,7 @@ una vez instalado podemos programar en el arduino según lo que necesitamos obte
 
 ![](http://fotos.subefotos.com/ffaa2f0c28e9c318633ff889be3798d0o.png)
  
- Y LUGO TE MUESTRA ES TA PANTALLA:
+ Y LUGO TE MUESTRA ESTA PANTALLA:
 
  ![](http://fotos.subefotos.com/cd2a46e5a63d5cd07bba9744b550bf61o.png)
 
