@@ -1,4 +1,4 @@
-                                           PROYECTO DE SEGURIDAD DE CAJA
+                                           PROYECTO DE SISTEMA DE  SEGURIDAD DE CAJA FUERTE
 
 
 
@@ -52,7 +52,7 @@ una vez instalado podemos programar en el arduino según lo que necesitamos obte
 
  ![](http://fotos.subefotos.com/6d0d1bdff15f7acb59809aac99e99bdbo.png)
  
-Y luego importas la librería y aparecen automáticamente algunos comandos:
+Y luego importas la librería y aparecen automáticamente:
 
 
 
