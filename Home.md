@@ -5,9 +5,13 @@
 1. Generalidades del proyecto
 
 
-    NOMBRES:                               GMAIL
-   * QUINTANA LAUPA LIZ                    lizquintanalaupa@gmail.com
-   * UTANI ANCA LIZ MELIZA                 utani2000@gmail.com
+    NOMBRES:                                         GMAIL
+   * QUINTANA LAUPA LIZ                              lizquintanalaupa@gmail.com
+   * UTANI ANCA LIZ MELIZA                           utani2000@gmail.com
 
 
-Integrantes, cada uno con su correo electrónico (es indispensable por que el docente se reserva el derecho de pedir pequeñas modificaciones o branchs a cualquier integrante del proyecto.
+2. Manual de Desarrollador
+
+
+Plataforma tecnológica (sistema operativo, instaladores, servidores, frameworks) describir detalladamente como se configura e instala cada prerequisito. Adjuntar instaladores o enlaces a estos que permitan encontrar estos recursos. Describir todo, como para bruto, no sobreentender ningún conocimiento previo.
+IDE utilizado, describir todos los detalles para cargar y ejecutar el proyecto
