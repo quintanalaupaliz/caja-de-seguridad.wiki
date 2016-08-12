@@ -1,4 +1,4 @@
-                                           proyecto caja de seguridad
+                                           PROYECTO DE SEGURIDAD DE CAJA
 
 
 
@@ -20,10 +20,15 @@
 
 Aquí entramos a  URL de UBIDOTS y nos muestra esta pantalla para registrarnos:
 
+![](http://fotos.subefotos.com/84e4d73c3137909f4efc57ee0637ec8co.png)
 
  Después se entra al botón sign up para poder registrarnos y luego el botón SIGN UP:
+
+![](http://fotos.subefotos.com/45bf8d176a7a5b8bef8fa990a7ffa42co.png)
  
 De ahí se entra en login para poder ingresar el nombre del usuario y la contraseña y luego se pone SIGN UP:
+
+![](http://fotos.subefotos.com/ffaa2f0c28e9c318633ff889be3798d0o.png)
  
 Y LUGO TE MUESTRA ES TA PANTALLA:
  
@@ -35,5 +40,4 @@ Luego se va al stetch en los cuales hay una opción de:
 Y luego importas la librería y aparecen automáticamente algunos comandos:
 
 
-Plataforma tecnológica (sistema operativo, instaladores, servidores, frameworks) describir detalladamente como se configura e instala cada prerequisito. Adjuntar instaladores o enlaces a estos que permitan encontrar estos recursos. Describir todo, como para bruto, no sobreentender ningún conocimiento previo.
-IDE utilizado, describir todos los detalles para cargar y ejecutar el proyecto
+
