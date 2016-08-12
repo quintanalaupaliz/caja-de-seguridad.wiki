@@ -57,6 +57,8 @@ Y luego importas la librería y aparecen automáticamente y listo ya esta conect
 
  ![](http://fotos.subefotos.com/cd2a46e5a63d5cd07bba9744b550bf61o.png)
 
+Ahí vemos cerrar y abrir nuestra puerta desde la nube
+
 
 
 
