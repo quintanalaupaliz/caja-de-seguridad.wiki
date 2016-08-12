@@ -59,6 +59,10 @@ Y luego importas la librería y aparecen automáticamente y listo ya esta conect
 
 Ahí vemos cerrar y abrir nuestra puerta desde la nube
 
+3.Manual de Administrador
+
+Descargar el código arduino de github 
+
 
 
 
