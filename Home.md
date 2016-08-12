@@ -52,16 +52,38 @@ una vez instalado podemos programar en el arduino según lo que necesitamos obte
 
  ![](http://fotos.subefotos.com/6d0d1bdff15f7acb59809aac99e99bdbo.png)
  
-Y luego importas la librería y aparecen automáticamente y listo ya esta conectado arduino con UBIDOTS desde alli podemos manipular nuestra puerta como vemos en la siguiente pantalla:
+Y luego importas la librería y aparecen automáticamente y listo ya esta conectado arduino con UBIDOTS desde allí podemos manipular nuestra puerta como vemos en la siguiente pantalla:
 
 
  ![](http://fotos.subefotos.com/cd2a46e5a63d5cd07bba9744b550bf61o.png)
 
 Ahí vemos cerrar y abrir nuestra puerta desde la nube
 
-3.Manual de Administrador
+3. Manual de Administrador
 
-Descargar el código arduino de github 
+Clonarlo el código arduino de github https://github.com/quintanalaupaliz/caja-de-seguridad.git luego abrir la carpeta "bienecho" con arduino luego conectar con UBIDOTS y listo:
+
+ ![](http://fotos.subefotos.com/6d0d1bdff15f7acb59809aac99e99bdbo.png)
+
+y luego te aparece esta pantalla:
+
+![](http://fotos.subefotos.com/cd2a46e5a63d5cd07bba9744b550bf61o.png)
+ya esta listo.
+
+4.  Manual de Usuario
+
+primeramente solo es entrar al https://ubidots.com/:
+
+![](http://fotos.subefotos.com/ffaa2f0c28e9c318633ff889be3798d0o.png)
+
+luego logearnos usurname y password y listo desde ahi ya pueds abrir cerrar tu puerta:
+
+![](http://fotos.subefotos.com/cd2a46e5a63d5cd07bba9744b550bf61o.png)
+
+todo es eso.
+
+ojo el usuario debe tener el código arduino para que funcione.
+
 
 
 
