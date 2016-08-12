@@ -52,7 +52,11 @@ una vez instalado podemos programar en el arduino según lo que necesitamos obte
 
  ![](http://fotos.subefotos.com/6d0d1bdff15f7acb59809aac99e99bdbo.png)
  
-Y luego importas la librería y aparecen automáticamente:
+Y luego importas la librería y aparecen automáticamente y listo ya esta conectado arduino con UBIDOTS desde alli podemos manipular nuestra puerta como vemos en la siguiente pantalla:
+
+
+ ![](http://fotos.subefotos.com/cd2a46e5a63d5cd07bba9744b550bf61o.png)
+
 
 
 
