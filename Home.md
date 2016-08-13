@@ -1,4 +1,5 @@
-                                           PROYECTO DE SISTEMA DE  SEGURIDAD DE CAJA FUERTE
+
+                                        PROYECTO DE SISTEMA DE  SEGURIDAD DE CAJA FUERTE
 
 
 
